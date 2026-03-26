@@ -1,0 +1,5 @@
+{
+  "name": "Long Châu Health Guardians",
+  "description": "Transform into a Health Guardian Hero and submit a lead form for Trung Tâm Sức Khoẻ Long Châu.",
+  "requestFramePermissions": ["camera"]
+}
